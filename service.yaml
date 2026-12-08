@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: playground
+  namespace: dev
+spec:
+  selector:
+    app: playground
+  ports:
+  - port: 8888        # port du service (port-forward dessus)
+    targetPort: 8080  # port du conteneur (ton app.py)
